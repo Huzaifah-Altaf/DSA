@@ -176,6 +176,7 @@ A collection of DSA questions to ace the coding interview!
 | [0557-reverse-words-in-a-string-iii](https://github.com/Huzaifah-Altaf/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Huzaifah-Altaf/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0917-reverse-only-letters](https://github.com/Huzaifah-Altaf/DSA/tree/master/0917-reverse-only-letters) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Huzaifah-Altaf/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2562-find-the-array-concatenation-value](https://github.com/Huzaifah-Altaf/DSA/tree/master/2562-find-the-array-concatenation-value) |
 ## Dynamic Programming
 |  |
@@ -376,4 +377,8 @@ A collection of DSA questions to ace the coding interview!
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Huzaifah-Altaf/DSA/tree/master/0219-contains-duplicate-ii) |
+## Linked List
+|  |
+| ------- |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Huzaifah-Altaf/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 <!---LeetCode Topics End-->
